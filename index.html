@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--Mykhailo Honcharov,mh24023-->
+<!--Validationn form will apear by click on sign up-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photobase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!--jQuery-->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="images.js"></script>
+    <script src="scripts.js"></script>
+</head>
+
+<!--Header with logo, search bar, sign in and sign up buttons, navigation bar with submenus-->
+<body>
+    <header class="header">
+        <div class="container">
+                <div class="header-top">
+                    <img class="header-logo" src="images/icon.png" height="50" width="50" alt="Photobase">
+                    <input type="text" class="search-bar" placeholder="Search">
+                    <div class="header-links">
+                        <a href="#" class="sign-in">Sign In</a>
+                        <a href="#" id="sign-up">Sign Up</a>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-bar">
+                    <li class="sub-menu-hover">
+                        <a href="#">Nature</a>
+                        <div class="sub-menu">
+                            <ul class="sum-menu-list">
+                                <li class="sum-menu-item"><a href="#">Mountains</a></li>
+                                <li class="sum-menu-item"><a href="#">Forests</a></li>
+                                <li class="sum-menu-item"><a href="#">Rivers</a></li>
+                                <li class="sum-menu-item"><a href="#">Deserts</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="sub-menu-hover">
+                        <a href="#">Architecture</a>
+                        <div class="sub-menu">
+                            <ul class="sum-menu-list">
+                                <li class="sum-menu-item"><a href="#">Modern</a></li>
+                                <li class="sum-menu-item"><a href="#">Classical</a></li>
+                                <li class="sum-menu-item"><a href="#">Skyscrapers</a></li>
+                                <li class="sum-menu-item"><a href="#">Bridges</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="sub-menu-hover">
+                        <a href="#">Abstract</a>
+                        <div class="sub-menu">
+                            <ul class="sum-menu-list">
+                                <li class="sum-menu-item"><a href="#">Geometric</a></li>
+                                <li class="sum-menu-item"><a href="#">Minimalist</a></li>
+                                <li class="sum-menu-item"><a href="#">Surreal</a></li>
+                                <li class="sum-menu-item"><a href="#">Expressionist</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="sub-menu-hover">
+                        <a href="#">Fashion</a>
+                        <div class="sub-menu">
+                            <ul class="sum-menu-list">
+                                <li class="sum-menu-item"><a href="#">Casual</a></li>
+                                <li class="sum-menu-item"><a href="#">Formal</a></li>
+                                <li class="sum-menu-item"><a href="#">Streetwear</a></li>
+                                <li class="sum-menu-item"><a href="#">Haute Couture</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="sub-menu-hover">
+                        <a href="#">Landscape</a>
+                        <div class="sub-menu">
+                            <ul class="sum-menu-list">
+                                <li class="sum-menu-item"><a href="#">Seascapes</a></li>
+                                <li class="sum-menu-item"><a href="#">Countryside</a></li>
+                                <li class="sum-menu-item"><a href="#">Urban</a></li>
+                                <li class="sum-menu-item"><a href="#">Mountainscapes</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!--Signup validation form-->
+    <form id="validationForm" action="https://www.w3schools.com/action_page.php" method="post">
+        
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <div id="nameError" class="error"></div>
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email">
+        <div id="emailError" class="error"></div>
+
+        <label for="date">Date of Birth:</label>
+        <input type="date" id="date" name="date">
+        <div id="dateError" class="error"></div>
+
+        <label for="month">Month (1-12):</label>
+        <input type="number" id="month" name="month">
+        <div id="monthError" class="error"></div>
+
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <!--Hero section with image and text-->
+    <section id="section-hero">
+        <div class="hero-col">
+            <img src="images/heroImg.jpg" alt="hero">
+        </div>
+        <div class="hero-col hero-text">
+            <h1 class="hero-title">Discover the world's top Designers & Creatives</h1>
+            <p class="hero-text">Our site is the leading destination to find & showcase creative work and home to the world's best design professionals.</p>
+            <a class="hero-button">Sign Up</a>
+        </div>
+    </section>
+
+    <!--About us section with text formation-->
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h3 class="section-suptitle">What we do</h3>
+                <h2 class="section-title">About us</h2>
+                <div class="section-text">
+                    <p><i>In our site you can post and watch pictures of other users<br>Also, you don’t have to worry about safety</i></p>
+                    <ol>
+                        <li>Creative Design</li>
+                        <li>Development</li>
+                        <li>Marketing & Branding</li>
+                        <li>Consultation</li>
+                        <li>Support</li>
+                    </ol>
+                </div>
+            </div>
+        </div>    
+        </section>
+
+        <!--Statistics section with text bold formation -->
+
+        <div class="statistics">
+            <div class="container">
+    
+                <div class="stat">
+                    <div class="stat__item">
+                        <div class="stat__count"><b>52</b></div>
+                        <div class="stat__text"><b>Photos uploaded</b></div>
+                    </div>
+                    <div class="stat__item">
+                        <div class="stat__count"><b>123</b></div>
+                        <div class="stat__text"><b>Active users</b></div>
+                    </div>
+                    <div class="stat__item">
+                        <div class="stat__count"><b>4</b></div>
+                        <div class="stat__text"><b>Different category</b></div>
+                    </div>
+                    <div class="stat__item">
+                        <div class="stat__count"><b>48</b></div>
+                        <div class="stat__text"><b>Active Days</b></div>
+                    </div>
+                    <div class="stat__item">
+                        <div class="stat__count"><b>24</b></div>
+                        <div class="stat__text"><b>staff members</b></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+        <!--Our team section with table formation-->
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h3 class="section-title">Our Team</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Role</th>
+                                <th>Location</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>John Doe</td>
+                                <td>Designer</td>
+                                <td>New York</td>
+                            </tr>
+                            <tr>
+                                <td>Jane Smith</td>
+                                <td>Developer</td>
+                                <td>London</td>
+                            </tr>
+                            <tr>
+                                <td>Sam Johnson</td>
+                                <td>Marketing</td>
+                                <td>San Francisco</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section> 
+
+        <!--Section with image gallery which added by javascript and jQuery-->
+
+        <section class="genres">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Shots</h2>
+                </div>
+                <div id="imageBtn"></div>
+                <div id="genres"></div>
+                <div id="imageGallery"></div>
+            </div>
+        </section>
+</body>
+</html>
