@@ -1,2 +1,2 @@
-#simple HTML-CSS-JS page
+# simple HTML-CSS-JS page
 html + css + js + jquery(a little)
